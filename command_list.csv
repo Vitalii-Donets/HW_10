@@ -1,0 +1,94 @@
+    1  cd HM10
+    2  cd [200~"C:\Users\vital\Desktop\HM10"~
+    3  cd"C:\Users\vital\Desktop\HM10"
+    4  -c && rm ~/.bash_history~
+    5  help
+    6  cd
+    7  cd dir HM10
+    8  cd HM10
+    9  dir
+   10  cd Desktop
+   11  dir
+   12  cd HM10
+   13  exit
+   14  cd Desktop/HM10
+   15  help
+   16  q
+   17  man
+   18  man ls
+   19  clear
+   20  cd
+   21  cd Desktop/HM10
+   22  cd..
+   23  cd ..
+   24  cd..
+   25  cd ..
+   26  clear
+   27  -c && rm ~/.bash_history
+   28  cd Desktop/Hm10
+   29  -c && rm ~/.bash_history
+   30  cd ..
+   31  cd ..
+   32  ls
+   33  clear
+   34  ls
+   35  cd /d/
+   36  ls
+   37  cd ..
+   38  cd c
+   39  ls
+   40  cd ..
+   41  cd e
+   42  ls
+   43  cd ~
+   44  cd 
+   45  ip config
+   46  ipconfig
+   47  cleam
+   48  clear
+   49  cd Desktop/HM10
+   50  clear
+   51  cd ..
+   52  clear
+   53  cd HW10
+   54  git config -- global user.name "Vitalii Donets"
+   55  [200~
+   56  git config --global user.name "Vitalii Donets"
+   57  git config --global user.email vitalyadonets2709@gmail.com
+   58  git clone https://github.com/Vitalii-Donets/HW_10.git
+   59  cd HW10
+   60  ls
+   61  cd HW_10
+   62  touch text_ignore.txt
+   63  echo "text_ignore.txt" >> .gitignore
+   64  git status
+   65  nano. gitignore
+   66  nano .gitignore
+   67  git status
+   68  git add
+   69  git add .
+   70  git status
+   71  git commit -m "Додано файл text_ignore.txt до списку виключень .gitignore"
+   72  git add gitignore
+   73  git add .gitignore
+   74  git status
+   75  git commit -m "Додано файл text_ignore.txt до списку виключень .gitignore"
+   76  git status
+   77  git log
+   78  touch main_test.txt
+   79  git add .
+   80  git commit -m "Додано файл main_test.txt"
+   81  git checkout -b develop
+   82  touch develop_test.txt
+   83  git add .
+   84  git commit -m "Додано порожній файл develop_test.txt"
+   85  nano develop_test.txt
+   86  git status
+   87  git add .
+   88  git status
+   89  git commit -m "Додано текст у файл develop_test.txt"
+   90  chekaut main
+   91  git checkout main
+   92  git merge develop
+   93  git log
+   94  history > command_list.csv
